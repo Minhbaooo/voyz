@@ -28,7 +28,7 @@ class MyApp extends StatelessWidget {
         //
         // This works for code too, not just values: Most code changes can be
         // tested with just a hot reload.
-        colorScheme: .fromSeed(
+        colorScheme: ColorScheme.fromSeed(
           seedColor: const Color.fromARGB(255, 58, 183, 169),
         ),
       ),
@@ -104,12 +104,12 @@ class _MyHomePageState extends State<MyHomePage> {
           // TRY THIS: Invoke "debug painting" (choose the "Toggle Debug Paint"
           // action in the IDE, or press "p" in the console), to see the
           // wireframe for each widget.
-          mainAxisAlignment: .center,
+          mainAxisAlignment: MainAxisAlignment.center,
           children: [
             const Padding(
-              padding: EdgeInsets.all(1.0),
+              padding: EdgeInsets.all(24.0),
               child: Text(
-                '“Dont scare of failure. Scare of not trying”\n- Minh Tuan',
+                '"Hành trình vạn dặm bắt đầu từ một bước chân.\nHãy cố gắng học tập từng ngày!"',
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontSize: 18,
